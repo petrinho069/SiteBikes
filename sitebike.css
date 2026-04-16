@@ -1,0 +1,336 @@
+* {
+    margin: 0; /* remove as margens padroes */
+    padding: 0; /* remove os espaçamentos padroes */
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* rolagem suave na tag html inteeira */
+}
+
+body {
+    font-family: 'Poppins', sans-serif; 
+    background-color: #f4f7f9;
+    color: #1f2933;
+    line-height: 1.6; /* aumenta a altura entre as linhas do texto p ficar mais facil de ler */
+}
+
+/* TOPO */
+.topo {
+    background-color: #0d1b2a;
+    color: white;
+    padding: 20px 40px; /* espaçamento interno do topo */
+}
+
+.topo-conteudo {
+    max-width: 1200px; /* limita a largura do conteudo no topo */
+    margin: 0 auto; /* centraliza o conteudo */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px; /* espaçamento entre os itens do topo */
+    flex-wrap: wrap; /* permite que os itens quebrem para a linha de baixo em telas pequenas */
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain; /* pra nao cortar a imagem na area */
+    border-radius: 50%;
+    background-color: white;
+    padding: 5px; /* espaco interno */
+}
+
+.logo-area h1 {
+    font-size: 1.8rem; /* 1.8 vezes maior que a fonte base */
+}
+
+.pesquisa {
+    display: flex;
+    gap: 8px;
+    flex: 1; /* faz a pesquisa ocupar o maximo de espaço disponivel */
+    max-width: 450px; /* mas limita o espaco ocupado ainda assim */
+}
+
+.pesquisa input {
+    flex: 1; 
+    padding: 10px 12px; /* espaçamento interno da pesquisa */
+    border: none; /* remove a borda padrao do botao */
+    border-radius: 8px;
+    outline: none; /* remove a borda quando clicado */
+}
+
+.pesquisa button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2a9d8f;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s; /* transicao pequena pro efeito */
+}
+
+.pesquisa button:hover {
+    background-color: #21867a; /* efeito na cor */
+}
+
+.acoes-topo {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.acoes-topo a,
+.acoes-topo button {
+    text-decoration: none;
+    color: white;
+    background: transparent;
+    border: 1px solid white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.acoes-topo a:hover,
+.acoes-topo button:hover {
+    background-color: white; /* efeito de fundo branco */
+    color: #0d1b2a; /* efeito de texto escuro */
+}
+
+/* MENU */
+.menu {
+    background-color: #13293d;
+}
+
+.menu ul {
+    max-width: 1200px; /* limita a largura */
+    margin: 0 auto; /* centraliza o menu */
+    list-style: none; /* remove as bolinhas da lista */
+    display: flex; /* itens do menu em linha */
+    justify-content: center;
+    gap: 30px; /* espaçamento entre os itens do menu */
+    padding: 15px 20px; /* espaçamento interno do menu */
+    flex-wrap: wrap; /* quebra linha */
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s; /* transicao pro hover */
+}
+
+.menu a:hover {
+    color: #84dcc6;
+}
+
+/* BANNER */
+.banner {
+    max-width: 1200px; /* limita a largura */
+    margin: 30px auto; /* centralizar em cima e em baixo */
+    background: linear-gradient(135deg, #0d1b2a, #1b4965); /* efeito de degradê no fundo do banner */
+    color: white;
+    padding: 50px 30px;
+    border-radius: 18px;
+    text-align: center; /* centralizar texto */
+}
+
+.banner h2 {
+    font-size: 2.2rem; /* vezes maior que a fonte base */
+    margin-bottom: 12px; /* espaçamento em baixo do titulo */
+    color: aliceblue;
+}
+
+.banner p {
+    font-size: 1.05rem;
+    max-width: 800px; /* limita a largura do parágrafo */
+    margin: 0 auto 20px; /* centraliza o parágrafo e da espaço em baixo */
+}
+
+.banner a {
+    display: inline-block; /* faz ele ser como um botao */
+    background-color: #2a9d8f;
+    color: white;
+    text-decoration: none; /* remove o sublinhado */
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s; /* transicao pro hover */
+}
+
+.banner a:hover {
+    background-color: #21867a; /* efeito na cor */
+}
+
+/* CONTEÚDO */
+main {
+    max-width: 1200px; /* limita a largura */
+    margin: 0 auto; /* centraliza o conteudo */
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 50px; /* espaçamento entre as seções de venda */
+}
+
+section h2 {
+    font-size: 2rem; 
+    margin-bottom: 20px;
+    color: #0d1b2a;
+    border-left: 6px solid #2a9d8f; /* linha bonitinha na esquerda do titulo */
+    padding-left: 12px;
+}
+
+/* PRODUTOS */
+.grid-produtos {
+    display: flex;
+    flex-wrap: wrap; /* deixa os produtos quebrem para a linha de baixo */
+    gap: 24px;
+    justify-content: center;
+}
+
+article.produto {
+    background-color: white;
+    width: 260px;
+    min-height: 360px; /* altura mínima do produto */
+    border-radius: 14px;
+    overflow: hidden; /* pra nao deixar o conteudo vazar do produto */
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08); /* sombra leve */
+    transition: 0.3s;
+}
+
+article.produto:hover {
+    transform: translateY(-5px); /* efeito de levantar o produto */
+}
+
+article.produto img {
+    width: 100%; /* ocupa toda a largura do produto */
+    height: 200px;
+    object-fit: cover; /* faz a imagem cobrir toda a area sem distorcer muito */
+}
+
+.produto-conteudo {
+    padding: 16px;
+}
+
+.produto-conteudo h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #102a43;
+}
+
+.produto-conteudo p {
+    color: #52606d;
+    margin-bottom: 12px;
+}
+
+.preco {
+    color: #2a9d8f;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* ARTIGOS */
+.artigos-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.artigo-info {
+    flex: 1 1 300px;
+    background-color: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.artigo-info h3 {
+    margin-bottom: 12px;
+    color: #102a43;
+}
+
+.artigo-info p {
+    color: #52606d;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #0d1b2a;
+    color: white;
+    padding: 30px 20px;
+    margin-top: 40px; /* espaço em cima do rodapé */
+}
+
+.footer-inner {
+    max-width: 1200px; /* limita a largura */
+    margin: 0 auto; 
+    text-align: center;
+}
+
+.footer-inner h3 {
+    margin-bottom: 10px; 
+}
+
+.footer-inner p {
+    margin-bottom: 8px;
+    color: #d9e2ec;
+}
+
+.footer-socials {
+    margin-top: 15px;
+}
+
+.footer-socials a {
+    display: inline-block; /* faz ele ser como um botao */
+    margin: 0 6px; /* espaco entre os botoes */
+    text-decoration: none; /* remove o sublinhado */
+    color: white;
+    border: 1px solid white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    background-color: white; /* efeito na cor */
+    color: #0d1b2a;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) { /* para telas menores que 768px */
+    .topo-conteudo {
+        flex-direction: column; /* os itens do topo ficam em coluna */
+        align-items: stretch; /* itens ocupam toda a largura disponivel */
+    }
+
+    .logo-area {
+        justify-content: center; /* centraliza a logo */
+    }
+
+    .pesquisa {
+        max-width: 100%; 
+    }
+
+    .acoes-topo {
+        justify-content: center;
+        flex-wrap: wrap; /*quebra de linha */
+    }
+
+    .banner h2 {
+        font-size: 1.7rem;
+    }
+
+    .menu ul {
+        gap: 15px; /* reduz o espacamento entre os itens */
+    }
+}

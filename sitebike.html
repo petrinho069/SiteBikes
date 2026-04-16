@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petrinho's Bike</title>
+    <link rel="stylesheet" href="sitebike.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- topo do site onde fica logo area de pesquisa e outras açoes -->
+    <header class="topo">
+        <div class="topo-conteudo">
+            <div class="logo-area">
+                <img src="img/Petrinhosbikelogo.png" alt="Logo da loja Petrinho's Bike">
+                <h1>Petrinho's Bike</h1>
+            </div>
+
+            <form class="pesquisa">
+                <input type="text" placeholder="Pesquisar bicicletas e acessórios">
+                <button type="submit">Buscar</button>
+            </form>
+
+            <nav class="acoes-topo">
+                <a href="#">Carrinho</a>
+                <button type="button">Login</button>
+            </nav>
+        </div>
+    </header>
+    <!-- menu de navegação do site -->
+    <nav class="menu">
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#destaques">Destaques</a></li>
+            <li><a href="#bicicletas">Bicicletas</a></li>
+            <li><a href="#acessorios">Acessórios</a></li>
+            <li><a href="#artigos">Artigos</a></li>
+            <li><a href="#rodape">Contato</a></li>
+        </ul>
+    </nav>
+    <!-- bannerzinho do site sobre os destaques e promocoes do site-->
+    <section class="banner" id="inicio">
+        <h2>O melhor do ciclismo em um só lugar</h2>
+        <p>
+            A Petrinho's Bike oferece bicicletas e acessórios com qualidade, conforto e segurança
+            para quem ama pedalar no dia a dia ou nos momentos de lazer.
+        </p>
+        <a href="#destaques">Ver destaques</a>
+    </section>
+
+    <main>
+        <!-- area do conteudo de destaque -->
+        <section id="destaques">
+            <h2>Destaques</h2>
+            <div class="grid-produtos">
+                <article class="produto">
+                    <img src="img/bicicleta1.webp" alt="Bicicleta Aro 29">
+                    <div class="produto-conteudo">
+                        <h3>Bicicleta Aro 29</h3>
+                        <p>Modelo ideal para quem busca resistência e conforto em diferentes trajetos.</p>
+                        <div class="preco">R$ 1.200,00</div>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="img/capacete.jpg" alt="Capacete para ciclismo">
+                    <div class="produto-conteudo">
+                        <h3>Capacete para Ciclismo</h3>
+                        <p>Mais proteção e segurança para seus passeios e treinos diários.</p>
+                        <div class="preco">R$ 120,00</div>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="img/bomba.jpg" alt="Bomba de ar portátil">
+                    <div class="produto-conteudo">
+                        <h3>Bomba de Ar Portátil</h3>
+                        <p>Praticidade e utilidade para manter sua bike sempre pronta.</p>
+                        <div class="preco">R$ 65,00</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- area das bicicletas -->
+        <section id="bicicletas">
+            <h2>Bicicletas</h2>
+            <div class="grid-produtos">
+                <article class="produto">
+                    <img src="img/bicicleta1.webp" alt="Bicicleta Aro 29">
+                    <div class="produto-conteudo">
+                        <h3>Bicicleta Aro 29</h3>
+                        <p>Excelente para passeios urbanos e trilhas leves.</p>
+                        <div class="preco">R$ 1.200,00</div>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="img/bicicleta2.jpg" alt="Bicicleta Speed">
+                    <div class="produto-conteudo">
+                        <h3>Bicicleta Speed</h3>
+                        <p>Ideal para velocidade, desempenho e pedaladas longas.</p>
+                        <div class="preco">R$ 1.800,00</div>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="img/bicicleta3.jpg" alt="Bicicleta Vulcano Aro 29">
+                    <div class="produto-conteudo">
+                        <h3>Bicicleta Vulcano Aro 29</h3>
+                        <p>Estrutura firme e design moderno para aventuras.</p>
+                        <div class="preco">R$ 1.400,00</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- acessorios de bike-->
+        <section id="acessorios">
+            <h2>Acessórios</h2>
+            <div class="grid-produtos">
+                <article class="produto">
+                    <img src="img/luvas.jpg" alt="Luvas para ciclismo">
+                    <div class="produto-conteudo">
+                        <h3>Luvas para Ciclismo</h3>
+                        <p>Conforto e aderência para melhorar sua experiência ao pedalar.</p>
+                        <div class="preco">R$ 45,00</div>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="img/garrafa.jpg" alt="Garrafa esportiva">
+                    <div class="produto-conteudo">
+                        <h3>Garrafa Esportiva</h3>
+                        <p>Hidratação prática para o ciclista em qualquer trajeto.</p>
+                        <div class="preco">R$ 30,00</div>
+                    </div>
+                </article>
+
+                <article class="produto">
+                    <img src="img/bomba.jpg" alt="Bomba de ar portátil">
+                    <div class="produto-conteudo">
+                        <h3>Bomba de Ar Portátil</h3>
+                        <p>Essencial para emergências e manutenção rápida.</p>
+                        <div class="preco">R$ 65,00</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- area dos artigos sobre ciclismo -->
+        <section id="artigos">
+            <h2>Artigos</h2>
+            <div class="artigos-container">
+                <article class="artigo-info">
+                    <h3>Importância do uso de capacete</h3>
+                    <p>
+                        O capacete é um item essencial para a segurança do ciclista, ajudando a reduzir riscos
+                        em caso de acidentes e oferecendo maior proteção durante o percurso.
+                    </p>
+                </article>
+
+                <article class="artigo-info">
+                    <h3>Benefícios de pedalar no dia a dia</h3>
+                    <p>
+                        Andar de bicicleta melhora a saúde, contribui para o bem-estar e ainda é uma alternativa
+                        sustentável e econômica para a mobilidade urbana.
+                    </p>
+                </article>
+
+                <article class="artigo-info">
+                    <h3>Como escolher a bicicleta ideal</h3>
+                    <p>
+                        Antes de comprar uma bicicleta, é importante observar o tipo de uso, o tamanho do aro,
+                        o conforto do modelo e os acessórios necessários para cada necessidade.
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <!-- rodape-->
+    <footer id="rodape">
+        <div class="footer-inner">
+            <h3>Petrinho's Bike</h3>
+            <p>Seu site de bicicletas e acessórios com qualidade, conforto e segurança.</p>
+            <p>&copy; 2026 Petrinho's Bike - Todos os direitos reservados.</p>
+
+            <div class="footer-socials">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">TikTok</a>
+                <a href="#">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
